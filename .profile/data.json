@@ -1,5 +1,5 @@
 {
- "key": "49b3ed1b",
+ "key": "c68b1c24",
  "stars": 12,
  "contributions": 855,
  "repos": 32,
@@ -115,9 +115,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -142,7 +146,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyCord",
    "text": "A Discord client based on Kettu!",
    "fork": true,
-   "stars": 147,
+   "stars": 148,
    "language": "TypeScript",
    "topics": [
     "android",
@@ -158,7 +162,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyManager",
    "text": "Shiggy your discord easily and without root!",
    "fork": true,
-   "stars": 59,
+   "stars": 60,
    "language": "Kotlin",
    "topics": []
   },
@@ -178,7 +182,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyCord",
    "text": "A Discord client based on Kettu!",
    "fork": true,
-   "stars": 147,
+   "stars": 148,
    "language": "TypeScript",
    "topics": [
     "android",
@@ -194,7 +198,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyManager",
    "text": "Shiggy your discord easily and without root!",
    "fork": true,
-   "stars": 59,
+   "stars": 60,
    "language": "Kotlin",
    "topics": []
   },
