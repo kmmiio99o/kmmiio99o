@@ -1,8 +1,8 @@
 {
- "key": "66a6ddfb",
+ "key": "81bf1abb",
  "stars": 12,
- "contributions": 859,
- "repos": 32,
+ "contributions": 858,
+ "repos": 31,
  "followers": 36,
  "languages": [
   [
@@ -158,7 +158,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyCord",
    "text": "A Discord client based on Kettu!",
    "fork": true,
-   "stars": 148,
+   "stars": 149,
    "language": "TypeScript",
    "topics": [
     "android",
@@ -183,7 +183,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyXposed",
    "text": "Shiggy your discord!",
    "fork": true,
-   "stars": 19,
+   "stars": 20,
    "language": "Kotlin",
    "topics": []
   }
@@ -194,7 +194,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyCord",
    "text": "A Discord client based on Kettu!",
    "fork": true,
-   "stars": 148,
+   "stars": 149,
    "language": "TypeScript",
    "topics": [
     "android",
@@ -219,16 +219,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyXposed",
    "text": "Shiggy your discord!",
    "fork": true,
-   "stars": 19,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "reseam-patches",
-   "url": "https://github.com/kmmiio99o/reseam-patches",
-   "text": "My own reseam patches, suitable for Spotify lovers",
-   "fork": true,
-   "stars": 5,
+   "stars": 20,
    "language": "Kotlin",
    "topics": []
   },
