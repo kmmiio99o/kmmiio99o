@@ -1,6 +1,6 @@
 {
- "key": "c53b5484",
- "stars": 13,
+ "key": "9ba2281a",
+ "stars": 14,
  "contributions": 868,
  "repos": 32,
  "followers": 36,
@@ -234,6 +234,15 @@
    "topics": []
   },
   {
+   "name": "TunePresence",
+   "url": "https://github.com/kmmiio99o/TunePresence",
+   "text": "TunePresence is a standalone Android application which shows what you're listening to on discord through Social SDK",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "discord-mobile-themes",
    "url": "https://github.com/kmmiio99o/discord-mobile-themes",
    "text": "Themes for mobile Kettu/Revenge Discord client modifications",
@@ -249,15 +258,6 @@
    "fork": false,
    "stars": 2,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "TunePresence",
-   "url": "https://github.com/kmmiio99o/TunePresence",
-   "text": "TunePresence is a standalone Android application which shows what you're listening to on discord through Social SDK",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
    "topics": []
   },
   {
