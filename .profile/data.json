@@ -1,8 +1,8 @@
 {
- "key": "79527448",
- "stars": 12,
- "contributions": 857,
- "repos": 31,
+ "key": "c53b5484",
+ "stars": 13,
+ "contributions": 868,
+ "repos": 32,
  "followers": 36,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Kotlin",
-   133699
+   406902
   ],
   [
    "CSS",
@@ -24,6 +24,14 @@
   [
    "HTML",
    23018
+  ],
+  [
+   "C++",
+   20372
+  ],
+  [
+   "Python",
+   10091
   ]
  ],
  "days": [
@@ -108,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 11,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 11
  },
  "pins": [
@@ -237,6 +249,15 @@
    "fork": false,
    "stars": 2,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "TunePresence",
+   "url": "https://github.com/kmmiio99o/TunePresence",
+   "text": "TunePresence is a standalone Android application which shows what you're listening to on discord through Social SDK",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
    "topics": []
   },
   {
