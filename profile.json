@@ -2,7 +2,7 @@
   "version": 1,
   "login": "kmmiio99o",
   "seed": "#976E7C",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -27,11 +27,11 @@
     "chips": [
       {
         "icon": "location_on",
-        "label": "Poland"
+        "label": "Earth"
       },
       {
         "icon": "code",
-        "label": "TypeScript · Kotlin · JavaScript"
+        "label": "TypeScript · Kotlin · C#"
       }
     ]
   },
@@ -69,6 +69,10 @@
           {
             "icon": "brand:kotlin",
             "label": "Kotlin"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
           }
         ]
       },
@@ -84,8 +88,12 @@
             "label": "Android"
           },
           {
-            "icon": "brand:dotnet",
-            "label": ".NET"
+            "icon": "brand:opensourceinitiative",
+            "label": "Open Source"
+          },
+          {
+            "icon": "brand:opencode",
+            "label": "OpenCode"
           }
         ]
       }
@@ -94,10 +102,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "ShiggyCord",
-      "ShiggyXposed",
-      "ShiggyManager",
-      "kmmiio99o.github.io"
+      "TunePresence",
+      "valenced-plugins",
+      "kmmiio99o.github.io",
+      "ShiggyCord"
     ],
     "overrides": {},
     "empty": "No description yet.",
@@ -112,7 +120,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": false
+    "showLanguages": true
   },
   "streak": {
     "title": "Streak",
@@ -128,33 +136,31 @@
       },
       {
         "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://x.com/zaveqo"
       },
       {
-        "icon": "public",
-        "url": "https://kmmiio99o.dev"
+        "icon": "globe",
+        "url": "https://zaveqo.zip"
       }
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true,
-    "shape": "soft"
+    "card": true
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://kmmiio99o.dev",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "https://github.com/kmmiio99o?tab=repositories",
+        "url": "",
         "style": "tonal"
       }
-    ],
-    "card": true
+    ]
   }
 }
