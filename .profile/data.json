@@ -1,7 +1,7 @@
 {
- "key": "a7f112fd",
+ "key": "ca1de7a6",
  "stars": 14,
- "contributions": 881,
+ "contributions": 883,
  "repos": 32,
  "followers": 36,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Kotlin",
-   406902
+   496261
   ],
   [
    "CSS",
@@ -27,7 +27,7 @@
   ],
   [
    "C++",
-   20372
+   21284
   ],
   [
    "Python",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 2,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 14,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -182,7 +158,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyManager",
    "text": "Shiggy your discord easily and without root!",
    "fork": true,
-   "stars": 61,
+   "stars": 62,
    "language": "Kotlin",
    "topics": []
   },
@@ -218,7 +194,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyManager",
    "text": "Shiggy your discord easily and without root!",
    "fork": true,
-   "stars": 61,
+   "stars": 62,
    "language": "Kotlin",
    "topics": []
   },
