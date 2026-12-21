@@ -1,13 +1,13 @@
 {
- "key": "3a3f4d34",
+ "key": "44e75436",
  "stars": 14,
- "contributions": 889,
+ "contributions": 890,
  "repos": 31,
  "followers": 38,
  "languages": [
   [
    "TypeScript",
-   1854305
+   1910053
   ],
   [
    "Kotlin",
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
