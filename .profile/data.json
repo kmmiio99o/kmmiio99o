@@ -1,5 +1,5 @@
 {
- "key": "6daaee3a",
+ "key": "66273d9",
  "stars": 14,
  "contributions": 892,
  "repos": 31,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "TypeScript",
-   1910053
+   1953736
   ],
   [
    "Kotlin",
@@ -150,7 +150,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyCord",
    "text": "A Discord client based on Kettu!",
    "fork": true,
-   "stars": 150,
+   "stars": 149,
    "language": "TypeScript",
    "topics": [
     "android",
@@ -186,7 +186,7 @@
    "url": "https://github.com/kmmiio99o/ShiggyCord",
    "text": "A Discord client based on Kettu!",
    "fork": true,
-   "stars": 150,
+   "stars": 149,
    "language": "TypeScript",
    "topics": [
     "android",
